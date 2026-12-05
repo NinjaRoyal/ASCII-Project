@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#container {
+    text-align: center;
+    width: 100%;
+}
+
+#status {
+    color: white;
+    font: 14px monospace;
+    margin-bottom: 15px;
+}
+
+#ascii {
+    display: none;
+}
+
+#canvas {
+    display: block;
+    max-width: 96vw;
+    max-height: 90dvh;
+    width: auto;
+    height: auto;
+    margin: auto;
+}
+#lockScreen {
+    position: fixed;
+    inset: 0;
+    background: #000;
+    color: #fff;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-family: monospace;
+    text-align: center;
+    padding: 20px;
+}
+
+#lockScreen h2 {
+    letter-spacing: 4px;
+}
+
+#lockScreen input,
+#lockScreen button {
+    background: #111;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 8px;
+    padding: 15px;
+    width: min(280px, 90vw);
+    font-family: monospace;
+    font-size: 16px;
+}
+
+#unlockButton {
+    cursor: pointer;
+}
+
+#unlockButton:hover {
+    background: #333;
+}
+
+#lockMessage {
+    color: #ff5555;
+}
